@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>NiVoX Esport</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<div id="menuBtn" onclick="toggleMenu()">
+  <span></span><span></span><span></span>
+</div>
+
+<nav id="menu">
+  <button onclick="go('home')">Accueil</button>
+  <button onclick="go('Annonce')">Annonce</button>
+  <button onclick="go('shop')">Boutique</button>
+  <button onclick="go('roster')">Roster</button>
+</nav>
+
+<section id="home" class="page active">
+  <h1>TEAM ESPORT NiVoX</h1>
+  <button class="btn" onclick="go('Annonce')">ENTRER</button>
+</section>
+
+<section id="Annonce" class="page">
+  <h2>Annonce</h2>
+  <p>Bientôt</p>
+</section>
+
+<section id="shop" class="page">
+  <h2>Boutique</h2>
+  <p>Rien pour l’instant</p>
+</section>
+
+<section id="roster" class="page">
+  <h2>Roster</h2>
+  <div id="players" class="players"></div>
+</section>
+
+<div id="modal">
+  <div id="modalBox">
+    <span id="close" onclick="closeModal()">✕</span>
+    <div id="info"></div>
+    <div id="socials"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
